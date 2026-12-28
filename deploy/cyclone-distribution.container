@@ -1,0 +1,24 @@
+# Template rendered by deploy/install.sh and deploy/update.sh; do not copy secrets here.
+[Unit]
+Description=Cyclone Distribution API
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=localhost/cyclone-distribution:__IMAGE_TAG__
+ContainerName=cyclone-distribution
+EnvironmentFile=%h/.config/cyclone-distribution/cyclone.env
+User=10001
+Group=10001
+UserNS=keep-id:uid=10001,gid=10001
+PublishPort=127.0.0.1:__HOST_PORT__:8081
+Volume=%h/.local/share/cyclone-distribution/database:/var/lib/cyclone/database
+Volume=%h/.local/share/cyclone-distribution/packages:/var/lib/cyclone/packages
+Volume=%h/.local/share/cyclone-distribution/temp:/var/lib/cyclone/temp
+
+[Service]
+Restart=on-failure
+TimeoutStartSec=900
+
+[Install]
+WantedBy=default.target

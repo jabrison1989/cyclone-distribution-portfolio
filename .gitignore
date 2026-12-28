@@ -1,0 +1,108 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!*.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+.netrc
+id_rsa
+id_ed25519
+secrets/
+
+# Local data and databases
+var/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.dump
+*.bak
+*.sql.gz
+backups/
+data/*.json
+!data/*.example.json
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.sock
+
+# Test artifacts
+junit.xml
+coverage.xml
+
+# Docker / container local overrides
+compose.override.yml
+docker-compose.override.yml
+
+# Local release packages and manifests
+artifacts/
+packages/
+releases/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.part
+
+# Alembic local cache
+alembic/__pycache__/
+
+# Generated API docs or clients
+generated/
+openapi.json
+
+# Temporary files
+tmp/
+temp/
+.cache/
